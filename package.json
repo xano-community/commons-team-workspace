@@ -53,7 +53,7 @@
     "@xano-sdk/docs": "^0.2.0",
     "@xano-sdk/mcp-oauth": "^1.0.2",
     "@xano-sdk/rbac": "^0.2.0",
-    "@xano/sdk": "1.0.22",
+    "@xano/sdk": "1.0.34",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
@@ -88,7 +88,7 @@
   },
   "xanosdk": {
     "@xano/sdk": {
-      "engine": "v0.2.10"
+      "engine": "v0.2.21"
     }
   }
 }

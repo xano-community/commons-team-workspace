@@ -503,7 +503,7 @@ Commons is a flagship a small team can trial. It is not a full replacement for a
 - **Why is Commons a separate repo?** It is the starting point for your own workspace. Change the name in `xano/app.ts`, and admins can rename it in Settings.
 
 <!-- BEGIN:xanosdk-built-with -->
-<!-- xanosdk 1.0.22 — generated; edits inside this block are overwritten -->
+<!-- xanosdk 1.0.34 — generated; edits inside this block are overwritten -->
 
 ## Built with
 
